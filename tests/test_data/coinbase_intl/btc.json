@@ -1,0 +1,7 @@
+{
+  "instrument_name": "BTC_USDC-PERPETUAL", "base_currency": "BTC", "quote_currency": "USDC",
+  "settlement_currency": "USDC", "is_active": true, "kind": "future", "instrument_type": "linear",
+  "underlying_type": "crypto", "settlement_period": "perpetual", "contract_size": 0.0001,
+  "min_trade_amount": 0.0001, "tick_size": 0.1, "maker_commission": 0.00015, "taker_commission": 0.00035,
+  "lot_size": 1, "tick_size_steps": []
+}

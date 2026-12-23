@@ -1,0 +1,48 @@
+{
+  "source": "https://drb.coinbase.com/api/v2/public/get_tradingview_chart_data",
+  "captured_date": "2026-11-03",
+  "params": {
+    "end_timestamp": 1790978400000,
+    "instrument_name": "BTC_USDC-PERPETUAL",
+    "resolution": "60",
+    "start_timestamp": 1790967600000
+  },
+  "result": {
+    "close": [
+      84311.5,
+      84460.2,
+      84528.3
+    ],
+    "cost": [
+      52265622.08496,
+      33570073.76631,
+      13218873.38933
+    ],
+    "high": [
+      84368.1,
+      84546.5,
+      84560.7
+    ],
+    "low": [
+      83976.2,
+      84224.5,
+      84415.9
+    ],
+    "open": [
+      84274.3,
+      84311.5,
+      84455.9
+    ],
+    "status": "ok",
+    "ticks": [
+      1790967600000,
+      1790971200000,
+      1790974800000
+    ],
+    "volume": [
+      620.8365,
+      397.7992,
+      156.4351
+    ]
+  }
+}
